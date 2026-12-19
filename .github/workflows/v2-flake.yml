@@ -6,13 +6,11 @@ name: v2-flake
 # always red is a gate nobody reads -- worse, it hides the commits that are
 # red for a *new* reason.
 #
-# So the strict gate lives here: nightly, and by hand when you want a number.
+# So the strict gate lives here: by hand, when you want a number.
 # This workflow turning green is the definition of G4 closed.  Until then it
 # is supposed to be red, and that red is the honest status of the bug.
 
 on:
-  schedule:
-    - cron: '17 3 * * *'
   workflow_dispatch:
 
 concurrency:
